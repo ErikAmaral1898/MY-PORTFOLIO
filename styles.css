@@ -115,7 +115,7 @@ body {
   font-size: 25px;
   font-weight: 400px;
   margin-top: 50px;
-  margin-bottom: 20px;
+  margin-bottom: 50px;
   margin-left: 50px;
   width: 750px;
 }
@@ -124,12 +124,12 @@ body {
   background-color: var(--laranja);
   color: var(--fundo);
   border: none;
+  text-decoration: none;
   border-radius: 25px;
   padding: 10px 20px;
   font-size: 30px;
   font-weight: 600;
   margin-left: 50px;
-  margin-top: 50px;
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
@@ -154,6 +154,7 @@ body {
   background-color: var(--azul);
   color: var(--fundo);
   border: none;
+  text-decoration: none;
   border-radius: 25px;
   padding: 10px 20px;
   font-size: 30px;
@@ -177,7 +178,7 @@ body {
   border-radius: 25px;
   cursor: pointer;
   transition: all 0.1s ease-in-out;
-  
+
 }
 
 
@@ -320,7 +321,9 @@ body {
 }
 
 @keyframes flutuar {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
 

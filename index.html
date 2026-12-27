@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="./styles.css">
     <title>Erik Amaral</title>
 </head>
@@ -16,9 +17,8 @@
         <img src="./img/My-logo.png" alt="Logo do site" class="logo">
         <nav class="navegacao">
             <a href="#" class="menu-link">Inicio</a>
-            <a href="#" class="menu-link">Projetos</a>
-            <a href="#" class="menu-link">sobre</a>
-            <a href="#" class="menu-link">contato</a>
+            <a href="#projetos" class="menu-link">Projetos</a>
+            <a href="#contatos" class="menu-link">Contato</a>
         </nav>
     </div>
 
@@ -32,26 +32,36 @@
                 class="degrade">JavaScript</span>, estou sempre em busca de novas tecnologias e
             tendências para aprimorar minhas habilidades e entregar projetos de <span class="degrade-title">alta
                 qualidade</span>.</p>
-        <button class="contact-button">Entrar em contato</button>
-        <button class="linkedin-button">LinkedIn</button>
+        <a class="contact-button" href="https://github.com/ErikAmaral1898" target="_blank"><i
+                class="fa-brands fa-github"></i> GitHub</a>
+
+        <a class="linkedin-button" href="https://www.linkedin.com/in/erik-amaral" target="_blank"><i
+                class="fa-brands fa-linkedin"></i> LinkedIn</a>
     </div>
     <img src="./img/My-Foto.png" alt="My Foto" class="my-foto">
 
-    <section class="projects">
+    <section class="projects" id="projetos">
         <h2 class="projects-title"> Meus <span class="degrade">Projetos</span>
         </h2>
 
         <div class="projeto-caixa">
 
             <div class="projeto-card">
+
+                <a href="https://erikamaral1898.github.io/GTA-VI/" target="_blank">
                 <img src="./img/Gta-vi.png" alt="Projeto 1" class="projetos-imagem">
+                </a>
+
                 <h2 class="projeto-name">GTA VI</h2>
                 <p class="projeto-descricao">Projeto de um Gerador de fotos de GTA VI, feito com HTML, CSS e JavaScript.
                 </p>
             </div>
 
             <div class="projeto-card">
+                <a href="https://erikamaral1898.github.io/projeto-mario-encanador/" target="_blank">
                 <img src="./img/Mario.png" alt="Projeto 2" class="projetos-imagem">
+                </a>
+
                 <h2 class="projeto-name">Mario</h2>
                 <p class="projeto-descricao">Site completo para encanadores Mario & Luigi, com vídeo de fundo,
                     formulário de contato animado e chamada direta para o WhatsApp.
@@ -59,7 +69,10 @@
             </div>
 
             <div class="projeto-card">
+                <a href="https://erikamaral1898.github.io/DevBurger/" target="_blank">
                 <img src="./img/DevBurguer.png" alt="Projeto 3" class="projetos-imagem">
+                </a>
+                
                 <h2 class="projeto-name">DevBurger</h2>
                 <p class="projeto-descricao">Cardápio digital de hamburgueria com filtro por categoria e desconto
                     aplicado na tela, mostrando os lanches de forma rápida e organizada para o cliente escolher.
@@ -67,7 +80,7 @@
             </div>
         </div>
 
-        <section class="contatos-container">
+        <section class="contatos-container" id="contatos">
             <h2 class="contatos">Entre em <span class="degrade">Contato</span></h2>
             <form class="contact-form" onsubmit="enviarWhats(event)">
 
@@ -76,7 +89,8 @@
                 </div>
 
                 <div class="grupo-form">
-                    <textarea placeholder="Digite sua mensagem aqui..." rows="6" class="input-field" id="mensagem"></textarea>
+                    <textarea placeholder="Digite sua mensagem aqui..." rows="6" class="input-field"
+                        id="mensagem"></textarea>
                 </div>
 
                 <button type="submit" class="button-whats">Enviar WhatsApp</button>
